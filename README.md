@@ -1,14 +1,17 @@
-<!-- the title opens the app; the other image sits inside an <a> with no href, so GitHub doesn't turn it into a link to the raw file -->
+<br />
+
 <p align="center">
-  <a href="https://antoshkah.github.io/stats/"><img src="assets/title.svg" alt="#stats — open the app" width="560"></a>
+  <a href="https://antoshkah.github.io/stats/#gh-light-mode-only"><img src="assets/btn-stats-light.svg" alt="#stats" /></a>
+  <a href="https://antoshkah.github.io/stats/#gh-dark-mode-only"><img src="assets/btn-stats-dark.svg" alt="#stats" /></a>
 </p>
 
 A tiny tracker for counting anything. Tap **+** to make a stat: a **#** counts, a **clock** times. Everything lives in your account in the cloud (via Supabase), so you log in to use it, and it's the same on every device. Nothing is kept on the device itself.
 
 It's a web app made for your phone. Open it in Safari or Chrome and **add it to your home screen**, and it runs full screen like a native app.
 
-<br>
-
 <p align="center">
-  <a><img src="assets/powered-by.svg" alt="powered by Claude Code" width="384"></a>
+  <a href="assets/powered-light.svg#gh-light-mode-only"><img src="assets/powered-light.svg" alt="powered by Claude Code" /></a>
+  <a href="assets/powered-dark.svg#gh-dark-mode-only"><img src="assets/powered-dark.svg" alt="powered by Claude Code" /></a>
 </p>
+
+<br />
