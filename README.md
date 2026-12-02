@@ -4,6 +4,8 @@ A tiny tracker for counting anything. Tap **+** to make a stat: a **#** counts, 
 
 It's a web app made for your phone. Open it in Safari or Chrome and **add it to your home screen**, and it runs full screen like a native app.
 
+<br />
+
 <p align="center">
   <a href="https://antoshkah.github.io/stats/#gh-light-mode-only"><img src="assets/btn-app-light.svg" alt="visit app." /></a>
   <a href="https://antoshkah.github.io/stats/#gh-dark-mode-only"><img src="assets/btn-app-dark.svg" alt="visit app." /></a>
